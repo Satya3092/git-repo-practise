@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Static Website</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        header{
+            background:#0078D7;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#005fa3;
+            padding:12px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:#ffd700;
+        }
+
+        .hero{
+            background:linear-gradient(to right,#0078D7,#00b4db);
+            color:white;
+            padding:80px 20px;
+            text-align:center;
+        }
+
+        .hero h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero p{
+            font-size:20px;
+            margin-bottom:25px;
+        }
+
+        .btn{
+            display:inline-block;
+            background:white;
+            color:#0078D7;
+            padding:12px 25px;
+            border-radius:5px;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .btn:hover{
+            background:#ffd700;
+            color:#000;
+        }
+
+        .container{
+            width:90%;
+            max-width:1100px;
+            margin:auto;
+            padding:50px 0;
+        }
+
+        .cards{
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+            justify-content:center;
+        }
+
+        .card{
+            background:white;
+            width:300px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+
+        .card h3{
+            margin-bottom:10px;
+        }
+
+        .card p{
+            margin-bottom:15px;
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+
+        @media(max-width:768px){
+            .hero h1{
+                font-size:36px;
+            }
+
+            .cards{
+                flex-direction:column;
+                align-items:center;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+<header>
+    <h1>My Static Website</h1>
+    <p>Built with HTML & CSS</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Welcome to My Website</h1>
+    <p>Create beautiful websites using only HTML and CSS.</p>
+    <a href="#" class="btn">Learn More</a>
+</section>
+
+<div class="container">
+
+    <h2 style="text-align:center; margin-bottom:30px;">Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Web Design</h3>
+            <p>Responsive and modern website designs for your business.</p>
+        </div>
+
+        <div class="card">
+            <h3>Development</h3>
+            <p>Fast, secure, and optimized websites built with modern technologies.</p>
+        </div>
+
+        <div class="card">
+            <h3>Support</h3>
+            <p>24/7 technical support to keep your website running smoothly.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 My Static Website | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
